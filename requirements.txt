@@ -1,0 +1,4 @@
+# gradio 가 요구하는 huggingface-hub 버전에 맞춰 pip 가 고르도록 고정하지 않음
+transformers
+sentencepiece
+sacremoses
